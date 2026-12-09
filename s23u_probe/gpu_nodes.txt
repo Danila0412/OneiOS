@@ -1,0 +1,29 @@
+# sh -c ls -lZ /dev/kgsl-3d0 /dev/kgsl /dev/udmabuf /dev/dma_heap /dev/dri 2>&1
+ls: /dev/kgsl: No such file or directory
+ls: /dev/udmabuf: No such file or directory
+
+crw-rw-rw- 1 system system u:object_r:gpu_device:s0          477,   0 2022-01-31 12:29 /dev/kgsl-3d0
+
+/dev/dma_heap:
+total 0
+cr--r--r-- 1 system system u:object_r:dmabuf_heap_device:s0                         249,  13 2022-01-31 12:29 qcom,camera
+cr--r--r-- 1 system system u:object_r:dmabuf_heap_device:s0                         249,  14 2022-01-31 12:29 qcom,camera-uncached
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_cma_secure_cdsp_heap_device:s0  249,   8 2022-01-31 12:29 qcom,cma-secure-cdsp
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_demura_heap_device:s0           249,   7 2022-01-31 12:29 qcom,demura
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_display_heap_device:s0          249,   6 2022-01-31 12:29 qcom,display
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_qseecom_heap_device:s0          249,   4 2022-01-31 12:29 qcom,qseecom
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_qseecom_ta_heap_device:s0       249,   5 2022-01-31 12:29 qcom,qseecom-ta
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_non_pixel:s0             249,   3 2022-01-31 12:29 qcom,secure-non-pixel
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_pixel:s0                 249,   2 2022-01-31 12:29 qcom,secure-pixel
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_sp_modem_heap_device:s0  249,  11 2022-01-31 12:29 qcom,secure-sp-modem
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_sp_tz_heap_device:s0     249,  12 2022-01-31 12:29 qcom,secure-sp-tz
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_sp_hlos_heap_device:s0          249,  10 2022-01-31 12:29 qcom,sp-hlos
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_system_heap_device:s0           249,   0 2022-01-31 12:29 qcom,system
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_user_contig_heap_device:s0      249,   9 2022-01-31 12:29 qcom,user-contig
+cr--r--r-- 1 system system u:object_r:dmabuf_system_heap_device:s0                  249,   1 2022-01-31 12:29 system
+
+/dev/dri:
+total 0
+crw-rw-rw- 1 root graphics u:object_r:graphics_device:s0  226,   0 2022-01-31 12:29 card0
+crw-rw-rw- 1 root graphics u:object_r:graphics_device:s0  226, 128 2022-01-31 12:29 renderD128
+# exit 1

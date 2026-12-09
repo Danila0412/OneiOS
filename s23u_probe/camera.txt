@@ -1,0 +1,16 @@
+# sh -c dumpsys media.camera 2>&1 | grep -E "Camera ID|Device version|Facing|Number of camera" | head -40
+Number of camera devices: 4
+    Facing: Back
+    Facing: Front
+    Facing: Back
+    Facing: Front
+    Facing: Front
+    Facing: Back
+    Facing: Back
+    Facing: Back
+    Facing: Back
+    Facing: Back
+    Facing: Back
+    Facing: Back
+    Facing: Front
+# exit 0

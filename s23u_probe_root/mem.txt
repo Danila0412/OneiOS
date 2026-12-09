@@ -1,0 +1,9 @@
+# sh -c head -5 /proc/meminfo; cat /proc/sys/vm/overcommit_memory /proc/sys/vm/max_map_count
+MemTotal:        7242344 kB
+MemFree:          105568 kB
+MemAvailable:    1320836 kB
+Buffers:            2272 kB
+Cached:          1173932 kB
+1
+65530
+# exit 0

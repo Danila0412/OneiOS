@@ -1,0 +1,10 @@
+# sh -c tail -n 3 /proc/self/maps; echo "---"; grep -E "stack|vdso" /proc/self/maps
+784a441000-784a442000 r--p 00000000 00:00 0                              [anon:.bss]
+784a442000-784a466000 rw-p 00000000 00:00 0                              [anon:.bss]
+7ff9050000-7ff9072000 rw-p 00000000 00:00 0                              [stack]
+---
+7cfd91d000-7cfd921000 rw-p 00000000 00:00 0                              [anon:stack_and_tls:main]
+7cfead3000-7cfeadb000 rw-p 00000000 00:00 0                              [anon:thread signal stack]
+7cfeae1000-7cfeae2000 r-xp 00000000 00:00 0                              [vdso]
+7fe6818000-7fe683a000 rw-p 00000000 00:00 0                              [stack]
+# exit 0

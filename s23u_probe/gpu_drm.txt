@@ -1,0 +1,80 @@
+# sh -c for c in /sys/class/drm/card*; do echo "== $c"; ls "$c"; cat "$c/device/uevent" 2>/dev/null; done
+== /sys/class/drm/card0
+card0-DP-1
+card0-DSI-1
+card0-Virtual-1
+card0-Virtual-2
+dev
+device
+power
+sde-crtc-0
+sde-crtc-1
+sde-crtc-2
+sde-crtc-3
+sde-crtc-4
+sde-crtc-5
+subsystem
+uevent
+DRIVER=msm_drm
+OF_NAME=qcom,mdss_mdp
+OF_FULLNAME=/soc/qcom,mdss_mdp@ae00000
+OF_COMPATIBLE_0=qcom,sde-kms
+OF_COMPATIBLE_N=1
+MODALIAS=of:Nqcom,mdss_mdpT(null)Cqcom,sde-kms
+== /sys/class/drm/card0-DP-1
+device
+dpms
+edid
+enabled
+modes
+power
+status
+subsystem
+uevent
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+== /sys/class/drm/card0-DSI-1
+device
+dpms
+edid
+enabled
+modes
+power
+status
+subsystem
+uevent
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+== /sys/class/drm/card0-Virtual-1
+device
+dpms
+edid
+enabled
+modes
+power
+status
+subsystem
+uevent
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+== /sys/class/drm/card0-Virtual-2
+device
+dpms
+edid
+enabled
+modes
+power
+status
+subsystem
+uevent
+MAJOR=226
+MINOR=0
+DEVNAME=dri/card0
+DEVTYPE=drm_minor
+# exit 0

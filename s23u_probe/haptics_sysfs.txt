@@ -1,0 +1,6 @@
+# sh -c ls -d /sys/class/*vib* /sys/class/timed_output /sys/class/leds/vibrator 2>&1; for f in $(find /sys/class -maxdepth 3 \( -name f0_measured -o -name motor_type -o -name vib_type \) 2>/dev/null | head -10); do echo "$f: $(cat $f 2>&1)"; done
+ls: /sys/class/timed_output: No such file or directory
+ls: /sys/class/leds/vibrator: No such file or directory
+/sys/class/sec_vib_inputff
+/sys/class/vib_info_class
+# exit 0

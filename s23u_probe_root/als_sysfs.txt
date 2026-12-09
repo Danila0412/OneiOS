@@ -1,0 +1,36 @@
+# sh -c ls /sys/class/sensors 2>&1 | head -50; for f in /sys/class/sensors/*light*/*; do [ -f "$f" ] && echo "$f: $(head -c 120 $f 2>&1 | tr "
+" " ")"; done 2>&1 | head -40
+accelerometer_sensor
+als_rear
+barometer_sensor
+flip_cover_detector_sensor
+grip_sensor
+gyro_sensor
+light_sensor
+magnetic_sensor
+proximity_sensor
+range_sensor
+sensor_dev
+ssc_core
+/sys/class/sensors/light_sensor/boled_enable: head: /sys/class/sensors/light_sensor/boled_enable: Permission denied 
+/sys/class/sensors/light_sensor/copr_roix: 117,111,104,69,68,72,119,113,105,120,114,106 
+/sys/class/sensors/light_sensor/debug_info: 192,1,100,100,0,61 
+/sys/class/sensors/light_sensor/dhr_sensor_info: 
+/sys/class/sensors/light_sensor/hallic_info: head: /sys/class/sensors/light_sensor/hallic_info: Permission denied 
+/sys/class/sensors/light_sensor/hyst: 65,5,31,218 
+/sys/class/sensors/light_sensor/lcd_onoff: head: /sys/class/sensors/light_sensor/lcd_onoff: Permission denied 
+/sys/class/sensors/light_sensor/light_cal: 0,-1,105 
+/sys/class/sensors/light_sensor/light_circle: 37.9 14.5 2.8 
+/sys/class/sensors/light_sensor/light_test: -1, -1, -1, 35784 
+/sys/class/sensors/light_sensor/lux: 35824,5169,33333,104,105,118 
+/sys/class/sensors/light_sensor/name: TMD4913 
+/sys/class/sensors/light_sensor/raw_data: 35824,5169,33333,104,105,118 
+/sys/class/sensors/light_sensor/read_copr: 0 
+/sys/class/sensors/light_sensor/register_read: [0x0]: 0x0 
+/sys/class/sensors/light_sensor/register_write: head: /sys/class/sensors/light_sensor/register_write: Permission denied 
+/sys/class/sensors/light_sensor/sensorhub_ddi_spi_check: 159 
+/sys/class/sensors/light_sensor/test_copr: 61,32,9,0 
+/sys/class/sensors/light_sensor/trim_check: TRIM 
+/sys/class/sensors/light_sensor/uevent: 
+/sys/class/sensors/light_sensor/vendor: AMS 
+# exit 0

@@ -1,0 +1,6 @@
+# sh -c grep -l -i vibrator /vendor/etc/vintf/*.xml /vendor/etc/vintf/manifest/*.xml 2>/dev/null | head; getprop | grep -i -E "vibr|haptic" | head
+/vendor/etc/vintf/manifest/vendor.samsung.hardware.vibrator-default.xml
+[init.svc.sec-vibrator-aidl]: [running]
+[init.svc_debug_pid.sec-vibrator-aidl]: [2040]
+[ro.boottime.sec-vibrator-aidl]: [15546297389]
+# exit 0

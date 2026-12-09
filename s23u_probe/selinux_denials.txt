@@ -1,0 +1,2 @@
+# sh -c dmesg 2>&1 | grep -i "avc: *denied" | grep -i -E "kgsl|udmabuf|dma_heap|input|binder" | tail -20
+# exit 0

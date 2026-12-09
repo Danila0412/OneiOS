@@ -1,0 +1,12 @@
+# sh -c dumpsys sensorservice 2>&1 | grep -i -E "light|ambient" | head -10
+Light seamless  Wakeup             (handle=0x000006f6)  active-count = 1; sampling_period(ms) = {250.0}, selected = 250.00 ms; batching_period(ms) = {0.0}, selected = 0.00 ms
+0x00000033) TMD4913 Light  Non-wakeup | AMS-OSLRAM      | ver: 2 | type: android.sensor.light(5) | perm: n/a | flags: 0x00000002
+0x0000058d) TMD4913 Light CCT WideIR Non-wakeup | AMS-OSLRAM      | ver: 2 | type: com.samsung.sensor.light_ir(65578) | perm: n/a | flags: 0x00000000
+0x000005e7) TMD4913 Light CCT  Non-wakeup | AMS-OSLRAM      | ver: 2 | type: com.samsung.sensor.light_cct(65587) | perm: n/a | flags: 0x00000000
+0x000006f6) Light seamless  Wakeup    | Samsung         | ver: 1 | type: com.samsung.sensor.light_seamless(65614) | perm: com.samsung.permission.SSENSOR | flags: 0x00000003
+Light seamless  Wakeup: last 50 events
+TMD4913 Light  Non-wakeup: last 50 events
+TMD4913 Light CCT  Non-wakeup: last 50 events
+TMD4913 Light CCT WideIR Non-wakeup: last 50 events
+Light seamless  Wakeup (handle=0x000006f6, connections=1)
+# exit 0

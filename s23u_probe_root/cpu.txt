@@ -1,0 +1,137 @@
+## cpu0
+cpu_capacity: 266 
+topology/core_id: 0 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu0/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 0 
+regs/identification/midr_el1: 0x00000000411fd461 
+regs/identification/revidr_el1: 0x0000000001800000 
+cpufreq/cpuinfo_max_freq: 2016000 
+cpufreq/cpuinfo_min_freq: 307200 
+cpufreq/related_cpus: 0 1 2 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 307200 441600 556800 672000 787200 902400 1017600 1113600 1228800 1344000 1459200 1555200 1670400 1785600 1900800 2016000  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu0/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu0/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu0/cache/index0/ways_of_associativity: No such file or directory shared 0
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu0/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu0/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu0/cache/index1/ways_of_associativity: No such file or directory shared 0
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu0/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu0/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu0/cache/index2/ways_of_associativity: No such file or directory shared 0
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu0/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu0/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu0/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu1
+cpu_capacity: 266 
+topology/core_id: 1 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu1/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 0 
+regs/identification/midr_el1: 0x00000000411fd461 
+regs/identification/revidr_el1: 0x0000000001800000 
+cpufreq/cpuinfo_max_freq: 2016000 
+cpufreq/cpuinfo_min_freq: 307200 
+cpufreq/related_cpus: 0 1 2 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 307200 441600 556800 672000 787200 902400 1017600 1113600 1228800 1344000 1459200 1555200 1670400 1785600 1900800 2016000  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu1/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu1/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu1/cache/index0/ways_of_associativity: No such file or directory shared 1
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu1/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu1/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu1/cache/index1/ways_of_associativity: No such file or directory shared 1
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu1/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu1/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu1/cache/index2/ways_of_associativity: No such file or directory shared 1-2
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu1/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu1/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu1/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu2
+cpu_capacity: 266 
+topology/core_id: 2 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu2/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 0 
+regs/identification/midr_el1: 0x00000000411fd461 
+regs/identification/revidr_el1: 0x0000000001800000 
+cpufreq/cpuinfo_max_freq: 2016000 
+cpufreq/cpuinfo_min_freq: 307200 
+cpufreq/related_cpus: 0 1 2 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 307200 441600 556800 672000 787200 902400 1017600 1113600 1228800 1344000 1459200 1555200 1670400 1785600 1900800 2016000  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu2/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu2/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu2/cache/index0/ways_of_associativity: No such file or directory shared 2
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu2/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu2/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu2/cache/index1/ways_of_associativity: No such file or directory shared 2
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu2/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu2/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu2/cache/index2/ways_of_associativity: No such file or directory shared 1-2
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu2/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu2/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu2/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu3
+cpu_capacity: 811 
+topology/core_id: 0 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu3/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 1 
+regs/identification/midr_el1: 0x00000000411fd4d0 
+regs/identification/revidr_el1: 0x0000000000000002 
+cpufreq/cpuinfo_max_freq: 2803200 
+cpufreq/cpuinfo_min_freq: 499200 
+cpufreq/related_cpus: 3 4 5 6 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 499200 614400 729600 844800 940800 1056000 1171200 1286400 1401600 1536000 1651200 1785600 1920000 2054400 2188800 2323200 2457600 2592000 2707200  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu3/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu3/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu3/cache/index0/ways_of_associativity: No such file or directory shared 3
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu3/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu3/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu3/cache/index1/ways_of_associativity: No such file or directory shared 3
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu3/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu3/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu3/cache/index2/ways_of_associativity: No such file or directory shared 3
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu3/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu3/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu3/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu4
+cpu_capacity: 811 
+topology/core_id: 1 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu4/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 1 
+regs/identification/midr_el1: 0x00000000411fd4d0 
+regs/identification/revidr_el1: 0x0000000000000002 
+cpufreq/cpuinfo_max_freq: 2803200 
+cpufreq/cpuinfo_min_freq: 499200 
+cpufreq/related_cpus: 3 4 5 6 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 499200 614400 729600 844800 940800 1056000 1171200 1286400 1401600 1536000 1651200 1785600 1920000 2054400 2188800 2323200 2457600 2592000 2707200  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu4/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu4/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu4/cache/index0/ways_of_associativity: No such file or directory shared 4
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu4/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu4/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu4/cache/index1/ways_of_associativity: No such file or directory shared 4
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu4/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu4/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu4/cache/index2/ways_of_associativity: No such file or directory shared 4
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu4/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu4/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu4/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu5
+cpu_capacity: 811 
+topology/core_id: 2 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu5/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 1 
+regs/identification/midr_el1: 0x00000000412fd470 
+regs/identification/revidr_el1: 0x000000000000001f 
+cpufreq/cpuinfo_max_freq: 2803200 
+cpufreq/cpuinfo_min_freq: 499200 
+cpufreq/related_cpus: 3 4 5 6 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 499200 614400 729600 844800 940800 1056000 1171200 1286400 1401600 1536000 1651200 1785600 1920000 2054400 2188800 2323200 2457600 2592000 2707200  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu5/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu5/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu5/cache/index0/ways_of_associativity: No such file or directory shared 5
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu5/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu5/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu5/cache/index1/ways_of_associativity: No such file or directory shared 5
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu5/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu5/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu5/cache/index2/ways_of_associativity: No such file or directory shared 5
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu5/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu5/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu5/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu6
+cpu_capacity: 811 
+topology/core_id: 3 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu6/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 1 
+regs/identification/midr_el1: 0x00000000412fd470 
+regs/identification/revidr_el1: 0x000000000000001f 
+cpufreq/cpuinfo_max_freq: 2803200 
+cpufreq/cpuinfo_min_freq: 499200 
+cpufreq/related_cpus: 3 4 5 6 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 499200 614400 729600 844800 940800 1056000 1171200 1286400 1401600 1536000 1651200 1785600 1920000 2054400 2188800 2323200 2457600 2592000 2707200  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu6/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu6/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu6/cache/index0/ways_of_associativity: No such file or directory shared 6
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu6/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu6/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu6/cache/index1/ways_of_associativity: No such file or directory shared 6
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu6/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu6/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu6/cache/index2/ways_of_associativity: No such file or directory shared 6
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu6/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu6/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu6/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## cpu7
+cpu_capacity: 1024 
+topology/core_id: 0 
+topology/cluster_id: head: /sys/devices/system/cpu/cpu7/topology/cluster_id: No such file or directory 
+topology/physical_package_id: 2 
+regs/identification/midr_el1: 0x00000000411fd4e0 
+regs/identification/revidr_el1: 0x0000000000000000 
+cpufreq/cpuinfo_max_freq: 3360000 
+cpufreq/cpuinfo_min_freq: 595200 
+cpufreq/related_cpus: 7 
+cpufreq/scaling_governor: walt 
+cpufreq/scaling_available_frequencies: 595200 729600 864000 998400 1132800 1248000 1363200 1478400 1593600 1708800 1843200 1977600 2092800 2227200 2342400 2476800 2592000 2726400 2841600 2956800  
+cpufreq/scaling_available_governors: walt conservative powersave performance schedutil  
+cache index0: level 1 type Data size cat: /sys/devices/system/cpu/cpu7/cache/index0/size: No such file or directory line cat: /sys/devices/system/cpu/cpu7/cache/index0/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu7/cache/index0/ways_of_associativity: No such file or directory shared 7
+cache index1: level 1 type Instruction size cat: /sys/devices/system/cpu/cpu7/cache/index1/size: No such file or directory line cat: /sys/devices/system/cpu/cpu7/cache/index1/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu7/cache/index1/ways_of_associativity: No such file or directory shared 7
+cache index2: level 2 type Unified size cat: /sys/devices/system/cpu/cpu7/cache/index2/size: No such file or directory line cat: /sys/devices/system/cpu/cpu7/cache/index2/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu7/cache/index2/ways_of_associativity: No such file or directory shared 7
+cache index3: level 3 type Unified size cat: /sys/devices/system/cpu/cpu7/cache/index3/size: No such file or directory line cat: /sys/devices/system/cpu/cpu7/cache/index3/coherency_line_size: No such file or directory ways cat: /sys/devices/system/cpu/cpu7/cache/index3/ways_of_associativity: No such file or directory shared 0-7
+## online: 0-7  present: 0-7

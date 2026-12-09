@@ -1,0 +1,81 @@
+# sh -c service list 2>&1 | grep -i bluetooth; echo "--- vintf"; grep -h -i -B2 -A8 "bluetooth" /vendor/etc/vintf/manifest.xml /vendor/etc/vintf/manifest/*.xml /vendor/etc/vintf/*.xml 2>/dev/null | head -80; echo "--- hw"; ls /vendor/lib64/hw 2>&1 | grep -i -E "bluetooth|bt"; echo "--- tty"; ls -l /dev/ttyHS* /dev/hci* 2>&1; echo "--- hwbinder services"; ls /dev/hwbinder /dev/vndbinder /dev/binder 2>&1
+116	bluetooth_manager: [android.bluetooth.IBluetoothManager]
+117	bluetooth_policy: [com.samsung.android.knox.bluetooth.IBluetoothPolicy]
+421	vendor.samsung.hardware.bluetooth.audio.ISehBluetoothAudioProviderFactory/default: [vendor.samsung.hardware.bluetooth.audio.ISehBluetoothAudioProviderFactory]
+--- vintf
+<manifest version="1.0" type="device">
+    <hal format="aidl">
+        <name>vendor.samsung.hardware.bluetooth.audio</name>
+        <fqname>ISehBluetoothAudioProviderFactory/default</fqname>
+    </hal>
+</manifest>
+    </hal>
+    <hal format="hidl">
+        <name>android.hardware.bluetooth</name>
+        <transport>hwbinder</transport>
+        <version>1.1</version>
+        <interface>
+            <name>IBluetoothHci</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.1::IBluetoothHci/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>android.hardware.camera.provider</name>
+        <transport>hwbinder</transport>
+        <fqname>@2.7::ICameraProvider/external/0</fqname>
+    </hal>
+    <hal format="hidl" override="true">
+        <name>android.hardware.gatekeeper</name>
+--
+    </hal>
+    <hal format="hidl">
+        <name>vendor.samsung.hardware.bluetooth</name>
+        <transport>hwbinder</transport>
+        <version>2.0</version>
+        <interface>
+            <name>ISehBluetooth</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@2.0::ISehBluetooth/default</fqname>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.samsung.hardware.bluetooth.a2dpsink</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>ISehBluetoothA2dpSinkProvidersFactory</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::ISehBluetoothA2dpSinkProvidersFactory/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.samsung.hardware.keymint</name>
+        <version>2</version>
+        <interface>
+            <name>ISehKeyMintExtension</name>
+            <instance>default</instance>
+        </interface>
+--- hw
+android.hardware.bluetooth.audio-impl-qti.so
+android.hardware.bluetooth.audio@2.0-impl.so
+android.hardware.bluetooth@1.0-impl-qti.so
+android.hardware.bluetooth@1.1-impl-qti.so
+audio.bluetooth.default.so
+audio.bluetooth_qti.default.so
+vendor.qti.hardware.bluetooth_audio@2.0-impl.so
+vendor.qti.hardware.bluetooth_audio@2.1-impl.so
+vendor.qti.hardware.bluetooth_sar@1.1-impl.so
+vendor.qti.hardware.btconfigstore@1.0-impl.so
+vendor.qti.hardware.btconfigstore@2.0-impl.so
+vendor.qti.hardware.bttpi-impl.so
+vendor.samsung.hardware.bluetooth.a2dpsink@1.0-impl.so
+--- tty
+ls: /dev/hci*: No such file or directory
+crw-rw---- 1 bluetooth net_bt 485,   0 2026-12-09 18:52 /dev/ttyHS0
+crw-rw---- 1 root      radio  485,   5 2022-01-31 12:29 /dev/ttyHS5
+--- hwbinder services
+/dev/binder
+/dev/hwbinder
+/dev/vndbinder
+# exit 0

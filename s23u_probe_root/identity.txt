@@ -1,0 +1,38 @@
+ro.product.model=SM-S918B
+ro.product.device=dm3q
+ro.product.name=dm3qxxx
+ro.product.board=kalama
+ro.board.platform=kalama
+ro.soc.model=SM8550
+ro.soc.manufacturer=QTI
+ro.hardware=qcom
+ro.build.version.release=17
+ro.build.version.sdk=37
+ro.build.version.sdk_full=37.0
+ro.build.version.security_patch=2026-10-05
+ro.build.version.oneui=90000
+ro.build.version.sem_platform_int=
+ro.build.version.sem_platform_minor=
+ro.build.PDA=S918BXXUAGZIF
+ro.build.AP=
+ro.build.flavor=dm3qxxx-user
+ro.build.type=user
+ro.boot.verifiedbootstate=green
+ro.boot.flash.locked=1
+ro.boot.warranty_bit=0
+ro.vendor.api_level=33
+ro.product.first_api_level=33
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.zygote=zygote64_32
+ro.kernel.version=5.15
+ro.config.knox=
+ro.boot.hardware.revision=
+persist.sys.dalvik.vm.lib.2=libart.so
+ro.surface_flinger.max_frame_buffer_acquired_buffers=3
+ro.sf.lcd_density=450
+ro.vendor.build.fingerprint=samsung/dm3qxxx/dm3q:13/TP1A.220624.014/S918BXXUAGZIF:user/release-keys
+ro.bootimage.build.fingerprint=samsung/dm3qxxx/dm3q:13/TP1A.220624.014/S918BXXUAGZIF:user/release-keys
+uname: Linux localhost 5.15.197-android13-8-34343818-abS918BXXUAGZIF #1 SMP PREEMPT Sun Sep 27 23:09:40 UTC 2026 aarch64 Toybox
+selinux: Enforcing
+id: uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+pagesize: 4096

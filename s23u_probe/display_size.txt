@@ -1,0 +1,4 @@
+# sh -c wm size; wm density
+Physical size: 1080x2316
+Physical density: 450
+# exit 0

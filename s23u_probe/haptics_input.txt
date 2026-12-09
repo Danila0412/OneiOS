@@ -1,0 +1,19 @@
+# sh -c grep -i -B1 -A8 -E "vib|haptic|cs40|ff" /proc/bus/input/devices | head -60
+I: Bus=0000 Vendor=0000 Product=a260 Version=00a1
+N: Name="sec_vibrator_inputff"
+P: Phys=
+S: Sysfs=/devices/platform/soc/9c0000.qcom,qupv3_i2c_geni_se/98c000.i2c/i2c-56/56-0040/input/input5
+U: Uniq=
+H: Handlers=event5 
+B: PROP=0
+B: EV=200001
+B: FF=124020000 0
+
+I: Bus=0018 Vendor=0000 Product=0000 Version=0000
+N: Name="als_rear"
+P: Phys=
+S: Sysfs=/devices/virtual/input/input6
+U: Uniq=
+H: Handlers=event6 
+B: PROP=0
+# exit 0

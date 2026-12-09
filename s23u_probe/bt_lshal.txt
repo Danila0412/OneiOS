@@ -1,0 +1,23 @@
+# sh -c command -v lshal && lshal 2>&1 | grep -i bluetooth | head -20
+/system/bin/lshal
+DM,FC Y android.hardware.bluetooth@1.0::IBluetoothHci/default                                         0/1        1928   
+DM,FC Y android.hardware.bluetooth@1.1::IBluetoothHci/default                                         0/1        1928   
+DM    Y vendor.samsung.hardware.bluetooth.a2dpsink@1.0::ISehBluetoothA2dpSinkProvidersFactory/default 0/10       23197  
+DM    Y vendor.samsung.hardware.bluetooth@2.0::ISehBluetooth/default                                  0/1        1928   
+FC    ? android.hardware.bluetooth@1.1::IBluetoothHci/default                                         N/A        1928   1928
+X     ? vendor.samsung.hardware.bluetooth.a2dpsink@1.0::ISehBluetoothA2dpSinkProvidersFactory/default N/A        N/A    23197 29269
+X     ? android.hardware.bluetooth.audio@2.0::I*/* (/vendor/lib/hw/)                  N/A        N/A    
+X     ? android.hardware.bluetooth.audio@2.0::I*/* (/vendor/lib64/hw/)                N/A        N/A    
+X     ? android.hardware.bluetooth@1.0::I*/* (/vendor/lib/hw/) (-qti)                 N/A        N/A    
+X     ? android.hardware.bluetooth@1.0::I*/* (/vendor/lib64/hw/) (-qti)               N/A        N/A    1928
+X     ? android.hardware.bluetooth@1.1::I*/* (/vendor/lib/hw/) (-qti)                 N/A        N/A    
+X     ? android.hardware.bluetooth@1.1::I*/* (/vendor/lib64/hw/) (-qti)               N/A        N/A    1928
+X     ? vendor.qti.hardware.bluetooth_audio@2.0::I*/* (/vendor/lib/hw/)               N/A        N/A    
+X     ? vendor.qti.hardware.bluetooth_audio@2.0::I*/* (/vendor/lib64/hw/)             N/A        N/A    
+X     ? vendor.qti.hardware.bluetooth_audio@2.1::I*/* (/vendor/lib/hw/)               N/A        N/A    
+X     ? vendor.qti.hardware.bluetooth_audio@2.1::I*/* (/vendor/lib64/hw/)             N/A        N/A    
+X     ? vendor.qti.hardware.bluetooth_sar@1.1::I*/* (/vendor/lib/hw/)                 N/A        N/A    
+X     ? vendor.qti.hardware.bluetooth_sar@1.1::I*/* (/vendor/lib64/hw/)               N/A        N/A    
+X     ? vendor.samsung.hardware.bluetooth.a2dpsink@1.0::I*/* (/vendor/lib/hw/)        N/A        N/A    
+X     ? vendor.samsung.hardware.bluetooth.a2dpsink@1.0::I*/* (/vendor/lib64/hw/)      N/A        N/A    23197
+# exit 0

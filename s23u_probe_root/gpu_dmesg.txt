@@ -1,0 +1,4 @@
+# sh -c dmesg 2>&1 | grep -i -E "kgsl|adreno|a8[0-9][0-9]|gmu|udmabuf" | head -80
+[217842.415607] [kworke][0x4e000a802b2][08:56:40.610734] kiwi_v2: [10427:I:PMO] pmo_core_enable_wow_in_fw: drv wow is enabled
+[217865.022945] [irq][0x4e01a874031][08:57:03.218061] kiwi_v2: [0:I:HIF] hif_wake_interrupt_handler: wake interrupt received on irq 406
+# exit 0

@@ -1,0 +1,11 @@
+# sh -c dmesg 2>&1 | grep -i -E "kgsl|adreno|a8[0-9][0-9]|gmu|udmabuf" | head -80
+[217615.844962] KernelSU: tp_marker: unmark process: pid:16864, uid: 1000, comm:TracingMuxer
+[217615.845167] KernelSU: tp_marker: mark process: pid:19037, uid: 10412, comm:TracingMuxer
+[217633.145807] [kworke][0x4df112a8021][08:53:11.340940] kiwi_v2: [24817:I:PMO] pmo_core_enable_wow_in_fw: drv wow is enabled
+[217635.604213] kgsl swapin timeJS(ms):196|159 tgid:13419 nr_unpinned_page:15703->0
+[217635.682180] kgsl swapin timeJS(ms):0|0 tgid:13419 nr_unpinned_page:21->0
+[217635.694757] kgsl swapin timeJS(ms):4|3 tgid:13419 nr_unpinned_page:42->0
+[217635.721965] kgsl swapin timeJS(ms):0|0 tgid:13419 nr_unpinned_page:21->0
+[217635.806589] kgsl swapin timeJS(ms):4|0 tgid:13419 nr_unpinned_page:63->0
+[217635.812576] kgsl swapin timeJS(ms):0|0 tgid:13419 nr_unpinned_page:21->0
+# exit 0

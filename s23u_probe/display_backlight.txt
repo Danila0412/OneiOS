@@ -1,0 +1,17 @@
+# /sys/class/backlight/panel
+actual_brightness: 0 
+bl_power: 0 
+brightness: 0 
+brightness_step: 256 
+max_brightness: 0 
+scale: unknown 
+type: raw 
+uevent: 
+# /sys/class/backlight/panel0-backlight
+actual_brightness: 0 
+bl_power: 0 
+brightness: 64 
+max_brightness: 612 
+scale: unknown 
+type: raw 
+uevent: 

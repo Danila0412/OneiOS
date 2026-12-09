@@ -1,0 +1,82 @@
+# /sys/class/kgsl/kgsl-3d0
+acd: 1 
+bcl: 1 
+bus_split: 1 
+clock_mhz: 475 
+default_pwrlevel: 8 
+dev: 477:0 
+dms: 0 
+force_bus_on: 0 
+force_clk_on: 0 
+force_no_nap: 1 
+force_rail_on: 0 
+freq_table_mhz: 719 680 615 550 475 401 348 295 220 124  
+ft_hang_intr_status: 1 
+ft_long_ib_detect: 1 
+ft_pagefault_policy: 0x0 
+ft_policy: 0xC2 
+gpu_available_frequencies: 719000000 680000000 615000000 550000000 475000000 401000000 348000000 295000000 220000000 124800000  
+gpu_busy_percentage: 5 % 
+gpu_clock_stats: 0 0 75366345 39862016 1902335404 182914090 282515395 1269158264 11629167693 0  
+gpu_llc_slice_enable: 1 
+gpu_model: Adreno740v2
+gpubusy:   58890 1000720 
+gpuclk: 475000000 
+gpuhtw_llc_slice_enable: 1 
+hwcg: 1 
+idle_timer: 80 
+ifpc: 1 
+ifpc_count: 0x9EEA96 
+l3_vote: 1 
+lm: 0 
+lpac: 1 
+max_clock_mhz: 615 
+max_gpuclk: 615000000 
+max_pwrlevel: 0 
+min_clock_mhz: 475 
+min_pwrlevel: 4 
+minbw_timer: 10 
+num_pwrlevels: 10 
+perfcounter: 0 
+popp: 0 
+preempt_count: 0x0 
+preemption: 0 
+pwrscale: 1 
+reset_count: 58912 
+sptp_pc: 0 
+temp: 44400 
+thermal_pwrlevel: 2 
+throttling: 0 
+touch_wake: 0 
+uevent: MAJOR=477 MINOR=0 DEVNAME=kgsl-3d0 
+wake_nice: -7 
+wake_timeout: 100 
+# /sys/class/kgsl/kgsl-3d0/devfreq
+available_frequencies: 719000000 680000000 615000000 550000000 475000000 401000000 348000000 295000000 220000000 124800000 
+available_governors: msm-adreno-tz 
+cur_freq: 475000000 
+governor: msm-adreno-tz 
+gpu_load: 5 
+max_freq: 615000000 
+min_freq: 124800000 
+mod_percent: 100 
+name: 3d00000.qcom,kgsl-3d0 
+suspend_time: 13638261 
+target_freq: 475000000 
+trans_stat:      From  :   To            : 719000000 680000000 615000000 550000000 475000000 401000000 348000000 295000000 220000000 124800000   time(ms)   719000000:         0         0         0         0         0         0         0         0         0         0         0   680000000:         0         0   
+uevent: 
+# /sys/class/kgsl/kgsl
+coherent: 0 
+coherent_max: 0 
+full_cache_threshold: 16777216 
+mapped: 388235264 
+mapped_max: 1124626432 
+max_reclaim_limit: 128000 
+page_alloc: 591089664 
+page_alloc_max: 1459560448 
+page_reclaim_per_call: 0 
+secure: 0 
+secure_max: 0 
+uevent: 
+vmalloc: 1056768 
+vmalloc_max: 1093632 

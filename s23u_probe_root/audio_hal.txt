@@ -1,0 +1,37 @@
+# sh -c ls /vendor/lib64/hw 2>&1 | grep -i -E "audio|aaudio"; getprop | grep -i -E "audio.*hal|aaudio" | head
+android.hardware.audio.effect@2.0-impl.so
+android.hardware.audio.effect@4.0-impl.so
+android.hardware.audio.effect@5.0-impl.so
+android.hardware.audio.effect@6.0-impl.so
+android.hardware.audio.effect@7.0-impl.so
+android.hardware.audio@2.0-impl.so
+android.hardware.audio@4.0-impl.so
+android.hardware.audio@5.0-impl.so
+android.hardware.audio@6.0-impl.so
+android.hardware.audio@7.0-impl.so
+android.hardware.audio@7.1-impl.so
+android.hardware.bluetooth.audio-impl-qti.so
+android.hardware.bluetooth.audio@2.0-impl.so
+audio.a2dpsink.default.so
+audio.bluetooth.default.so
+audio.bluetooth_qti.default.so
+audio.primary.default.so
+audio.primary.kalama.so
+audio.r_submix.default.so
+audio.sec_primary.default.so
+audio.usb.default.so
+libsecaudiohal_aidl.so
+vendor.qti.hardware.bluetooth_audio@2.0-impl.so
+vendor.qti.hardware.bluetooth_audio@2.1-impl.so
+vendor.samsung.hardware.audio@1.0-impl.so
+[aaudio.hw_burst_min_usec]: [2000]
+[aaudio.mmap_exclusive_policy]: [2]
+[aaudio.mmap_policy]: [2]
+[init.svc.vendor.audio-hal]: [running]
+[init.svc.vendor.secaudiohal-aidl]: [running]
+[init.svc_debug_pid.vendor.audio-hal]: [23197]
+[init.svc_debug_pid.vendor.secaudiohal-aidl]: [23196]
+[ro.audio.ihaladaptervendorextension_enabled]: [true]
+[ro.boottime.vendor.audio-hal]: [15338953326]
+[ro.boottime.vendor.secaudiohal-aidl]: [15450025253]
+# exit 0

@@ -1,0 +1,4 @@
+# sh -c for f in /sys/module/udmabuf/parameters/*; do echo "$f: $(cat $f)"; done
+cat: /sys/module/udmabuf/parameters/*: No such file or directory
+/sys/module/udmabuf/parameters/*: 
+# exit 0

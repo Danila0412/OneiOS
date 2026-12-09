@@ -1,0 +1,278 @@
+# /sys/class/power_supply/ac
+online: 0 
+temp: 351 
+type: Mains 
+uevent: POWER_SUPPLY_NAME=ac POWER_SUPPLY_TYPE=Mains POWER_SUPPLY_ONLINE=0 POWER_SUPPLY_TEMP=351 
+# /sys/class/power_supply/battery
+2g_call: 
+3g_call: 
+auth: 
+batt_battery_id: 2 
+batt_capacity_max: 990 
+batt_charging_source: 4 
+batt_chip_id: 1 
+batt_current_event: 0 
+batt_current_ua_avg: 156250 
+batt_current_ua_now: 252343 
+batt_ext_dev_chg: 
+batt_factory_mode: 0 
+batt_filter_cfg: cea4 
+batt_full_capacity: 100 
+batt_high_current_usb: 0 
+batt_hv_wireless_pad_ctrl: 
+batt_hv_wireless_status: 1 
+batt_inbat_voltage: 3781 
+batt_inbat_voltage_adc: -1 
+batt_inbat_voltage_ocv: 3779 
+batt_inbat_wireless_cs100: 0 
+batt_jig_gpio: 1 
+batt_lp_charging: 
+batt_misc_event: 65536 
+batt_misc_test: 0 
+batt_read_adj_soc: 
+batt_read_raw_soc: 3225 
+batt_repcap_1st: -1 
+batt_reset_soc: 
+batt_shipmode_test: 0 
+batt_slate_mode: 0 
+batt_soc_rechg: 0 
+batt_swelling_control: 0 
+batt_temp: 320 
+batt_temp_adc: 448572 
+batt_temp_adc_aver: 
+batt_temp_aver: 
+batt_temp_control_test: 0 
+batt_temp_raw: 320 
+batt_temp_table: head: /sys/class/power_supply/battery/batt_temp_table: Invalid argument 
+batt_temp_test: 32767 32767 32767 32767 32767 32767 0 
+batt_tx_event: 0 
+batt_type: GH43-05141A+DL1WB15AS+XXXXXXX 
+batt_vf_adc: 0 
+batt_vfocv: 3783 
+batt_vol_adc: 0 
+batt_vol_adc_aver: 
+batt_vol_adc_cal: 
+batt_vol_aver: 
+batt_voltage_now: 3775000 
+batt_wdt_control: 0 
+batt_wireless_firmware_update: 1 
+batt_wpc_temp: 320 
+batt_wpc_temp_adc: 448615 
+battery_cycle: 636 
+battery_cycle_test: 
+battery_dump: 3777,135,475,550,32,321,314,356,321,0,332,356,0,Charging,NO_CHARGING,Normal,Good,USB,1,Normal,0,0,9300,0x0,0x10000,0x0,0,0,0000,0000,00000000,0,0,0,0,636,3783,3225,990,0, 
+blkt_temp: 0 
+blkt_temp_adc: 0 
+boot_completed: head: /sys/class/power_supply/battery/boot_completed: Invalid argument 
+browser: 
+call: 
+camcorder: 
+camera: 
+capacity: 32 
+cc_info: 520000 
+charge_counter: 1511250 
+charge_counter_shadow: 4 
+charge_full: 5000000 
+charge_full_design: 5000000 
+charge_now: 1 
+charge_otg_control: 
+charge_type: Fast 
+charge_uno_control: 
+charger_ic_name: MAX77705 
+charging_type: USB 
+check_ps_ready: 0 
+check_sub_chg: 0 
+chg_current_adc: 0 
+chg_info: 0000 0000 00000000 
+chg_soc_lim: 60 70 
+chg_temp: 355 
+chg_temp_adc: 397923 
+chg_type: USB 
+cisd_cable_data: 0 0 0 0 0 0 0 0 0 
+cisd_cable_data_json: "TA":"0","AFC":"0","AFC_FAIL":"0","QC":"0","QC_FAIL":"0","PD":"0","PD_HIGH":"0","HV_WC_20":"0","FPDO_DC":"0" 
+cisd_data: 0 8 55 4695 4470 14 1 636 3051 39 1 0 2 0 0 38 429 -106 667 -112 429 -200 415 -123 429 145 667 153 429 145 415 144 0 68 0 0 0 0 0 97 0 4560 44 1 4577 4577 0 0 2 0 0 0 0 0 0 0 325 321 0 0 380 331 316 313 325 321 0 0 378 331 316 313 0 0 0 0 0 0 0 0 0 0 1 1 
+cisd_data_d_json: "FULL_CNT_D":"1","CAP_MAX_D":"4577","CAP_MIN_D":"4577","RECHARGING_CNT_D":"0","VALERT_CNT_D":"0","WIRE_CNT_D":"2","WIRELESS_CNT_D":"0","HIGH_SWELLING_CNT_D":"0","LOW_SWELLING_CNT_D":"0","WC_HIGH_SWELLING_CNT_D":"0","SWELLING_FULL_CNT_D":"0","SWELLING_RECOVERY_CNT_D":"0","AICL_CNT_D":"0","BATT_THM_MA
+cisd_data_json: "RESET_ALG":"0","ALG_INDEX":"8","FULL_CNT":"55","CAP_MAX":"4695","CAP_MIN":"4470","RECHARGING_CNT":"14","VALERT_CNT":"1","BATT_CYCLE":"636","WIRE_CNT":"3051","WIRELESS_CNT":"39","HIGH_SWELLING_CNT":"1","LOW_SWELLING_CNT":"0","WC_HIGH_SWELLING_CNT":"2","SWELLING_FULL_CNT":"0","SWELLING_RECOVERY_CNT":
+cisd_event_data: 0 0 0 0 0 2 0 0 
+cisd_event_data_json: "DC_ERR":"0","TA_OCP_DET":"0","TA_OCP_ON":"0","OVP_EVENT_POWER":"0","OVP_EVENT_SIGNAL":"0","OTG":"2","D2D":"0","POR_REINIT":"0" 
+cisd_fullcaprep_max: 4577 
+cisd_pd_data: 1 0x0000:7 
+cisd_pd_data_json: "PID":"1","PID_OTHER":"7" 
+cisd_power_data: 0 
+cisd_power_data_json: "COUNT":"0" 
+cisd_tx_data: 0 0 0 0 0 
+cisd_tx_data_json: "ON":"0","OTHER":"0","GEAR":"0","PHONE":"0","BUDS":"0" 
+cisd_wc_data: 2 0x00:32 0x10:2 
+cisd_wc_data_json: "INDEX":"2","PAD_0x00":"32","PAD_0x10":"2" 
+cisd_wire_count: 3051 
+current_avg: 121 
+current_now: -17 
+data_call: 
+dc_adc_mode: 
+dc_op_mode: 0 
+dc_rb_en: 0 
+dc_vbus: 0 
+dchg_adc_mode_ctrl: 
+dchg_temp: 359 
+dchg_temp_adc: 896000 
+direct_charging_chg_status: NO_CHARGING 
+direct_charging_iin: 0 
+direct_charging_status: 0 
+direct_charging_step: -1 
+err_wthm: 0 
+error_cause: 0 
+event: 
+ext_event: 
+factory_mode: 0 
+factory_mode_bypass: 
+factory_mode_disable: 
+factory_mode_relieve: 
+factory_voltage_regulation: 
+fg_asoc: 98 
+fg_capacity: 0x11e4 0x0609 0x0609 0x05c3 
+fg_cycle: 43 
+fg_full_voltage: 4380 4310 
+fg_fullcapnom: 4560 
+fg_reg_dump: 
+fg_reset_cap: 
+gps: 
+health: Good 
+hmt_ta_charge: 1 
+hmt_ta_connected: 0 
+hotspot: 
+hp_d2d: 0 
+hv_charger_set: 
+hv_charger_status: 0 
+hv_wc_charger_status: 0 
+lcd: 
+led_cover: 0 
+lrp: 332 
+lte: 
+mode: main 
+mst_en: 0 
+mst_switch_test: ffffffc3 
+music: 
+normal_mode_bypass: 
+online: 4 
+otp_firmware_result: 0 
+otp_firmware_ver: ffffffff 
+otp_firmware_ver_bin: 301d 
+pass_through: 0 
+pd_disable: 0 
+power_avg: 544 
+power_now: 570 
+present: 1 
+prev_battery_data: 
+prev_battery_info: 0,0,0,0 
+safety_timer_info: 86487186 
+safety_timer_set: 1 
+set_stability_test: 0 
+siop_activated: 
+siop_event: 0 
+siop_level: 100 
+spsn_test: 0 
+status: Charging 
+store_mode: 0 
+sub_bat_temp: 0 
+sub_bat_temp_adc: 0 
+sub_chg_temp: head: /sys/class/power_supply/battery/sub_chg_temp: Invalid argument 
+sub_chg_temp_adc: head: /sys/class/power_supply/battery/sub_chg_temp_adc: Invalid argument 
+switch_charging_source: 1 
+talk_gsm: 
+talk_wcdma: 
+technology: Li-ion 
+temp: 320 
+temp_ambient: 320 
+test_mode: 0 
+time_to_full_now: 19998 
+type: Battery 
+uevent: POWER_SUPPLY_NAME=battery POWER_SUPPLY_TYPE=Battery POWER_SUPPLY_STATUS=Charging POWER_SUPPLY_CHARGE_TYPE=Fast POWER_SUPPLY_HEALTH=Good POWER_SUPPLY_PRESENT=1 POWER_SUPPLY_ONLINE=4 POWER_SUPPLY_TECHNOLOGY=Li-ion POWER_SUPPLY_VOLTAGE_NOW=3767000 POWER_SUPPLY_VOLTAGE_AVG=3771000 POWER_SUPPLY_CURRENT_N
+update: 
+usb_conf_test: head: /sys/class/power_supply/battery/usb_conf_test: Invalid argument 
+usb_temp: 314 
+usb_temp_adc: 454995 
+vbyp_voltage: 4826 
+video: 
+voltage_avg: 3771000 
+voltage_min_design: 3300000 
+voltage_now: 3767000 
+voter_status: IV: VOTER_CABLE:			en=1 v=5000 p=0 IV: VOTER_DC_MODE:			en=1 v=9000 p=0 IV: INIT: v=5000 IV: voter=VOTER_CABLE type=Min v=5000 TOPOFF: INIT: v=485 TOPOFF: voter=None type=Min v=485 CHGEN: VOTER_CABLE:			en=1 v=3 p=0 CHGEN: INIT: v=1 CHGEN: voter=VOTER_CABLE type=Min v=3 DCFV: VOTER_DC_STEP_CHARGE:		
+wc_adc: 
+wc_auth_adt_sent: None 
+wc_cmd_info: 0x00 0x00 
+wc_control: 1 
+wc_control_cnt: 3 
+wc_duo_rx_power: 0 
+wc_enable: 1 
+wc_ic_chip_id: 3 
+wc_ic_grade: 0xffffffc3 0xffffffff 
+wc_op_freq: -1 
+wc_param_info: 942677280 
+wc_rx_connected: 0 
+wc_rx_connected_dev: 0 
+wc_status: 0 
+wc_tx_avg_curr: 0 
+wc_tx_en: 0 
+wc_tx_id: 0 
+wc_tx_mfc_iin_from_uno: -1 
+wc_tx_mfc_vin_from_uno: -1 
+wc_tx_stop_capacity: 30 
+wc_tx_timer_en: 
+wc_tx_total_pwr: 0 
+wc_tx_vout: 5000 
+wc_vout: 0 
+wc_vrect: 0 
+wibro: 
+wifi: 
+# /sys/class/power_supply/max77705-charger
+chip_id: 15 
+data: 0xb1 : 0x7a 0xb2 : 0xdf 0xb3 : 0xe0 0xb4 : 0x31 0xb5 : 0x00 0xb6 : 0xff 0xb7 : 0x15 0xb8 : 0x38 0xb9 : 0x4b 0xba : 0x9e 0xbb : 0x16 0xbc : 0x60 0xbd : 0xec 0xbe : 0x34 0xbf : 0x00 0xc0 : 0x92 0xc1 : 0x10 0xc2 : 0x00 0xc3 : 0x68 
+online: 3 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=max77705-charger POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=3 
+# /sys/class/power_supply/max77705-fuelgauge
+fg_data: 0x00:	0x0080 0x01:	0xff9b 0x02:	0x7f80 0x03:	0xff01 0x04:	0x1900 0x05:	0x024e 0x06:	0x2043 0x07:	0x61da 0x08:	0x2000 0x09:	0xbcb2 0x0a:	0x0146 0x0b:	0x0025 0x0c:	0x0010 0x0d:	0x21a1 0x0e:	0x212a 0x0f:	0x026a 0x10:	0x0718 0x11:	0xffff 0x12:	0x2f00 0x13:	0x5b00 0x14:	0x0549 0x15:	0x0148 0x16:	0x2039 0
+online: head: /sys/class/power_supply/max77705-fuelgauge/online: Invalid argument 
+type: Unknown 
+uevent: 
+# /sys/class/power_supply/max77705-otg
+online: 0 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=max77705-otg POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=0 
+# /sys/class/power_supply/mfc-charger
+mfc_addr: 0x0 
+mfc_data: addr: 0x0 read fail 
+mfc_packet: 
+mfc_size: 0x1 
+online: 1 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=mfc-charger POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=1 
+# /sys/class/power_supply/otg
+online: 0 
+sec_type: OTG 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=otg POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=0 POWER_SUPPLY_VOLTAGE_MAX=0 
+voltage_max: 0 
+# /sys/class/power_supply/pca9481-charger
+online: 0 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=pca9481-charger POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=0 
+# /sys/class/power_supply/pogo
+online: 0 
+sec_type: POGO 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=pogo POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=0 
+# /sys/class/power_supply/sec-direct-charger
+online: 3 
+type: Unknown 
+uevent: POWER_SUPPLY_NAME=sec-direct-charger POWER_SUPPLY_TYPE=Unknown POWER_SUPPLY_ONLINE=3 
+# /sys/class/power_supply/usb
+online: 1 
+type: USB 
+uevent: POWER_SUPPLY_NAME=usb POWER_SUPPLY_TYPE=USB POWER_SUPPLY_ONLINE=1 
+# /sys/class/power_supply/wireless
+online: 0 
+present: 1 
+sgf: head: /sys/class/power_supply/wireless/sgf: Invalid argument 
+type: Wireless 
+uevent: POWER_SUPPLY_NAME=wireless POWER_SUPPLY_TYPE=Wireless POWER_SUPPLY_ONLINE=0 POWER_SUPPLY_PRESENT=1 

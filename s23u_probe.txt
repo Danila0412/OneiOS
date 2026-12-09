@@ -1,0 +1,2 @@
+copy: /storage/emulated/0/Download/oneios-s25-probe-20261209-185308.tar.gz
+s25-probe: done: /data/local/tmp/oneios-s25-probe-20261209-185308.tar.gz (33 files in /data/local/tmp/oneios-s25-probe-20261209-185308)
